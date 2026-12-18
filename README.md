@@ -74,7 +74,7 @@ npm run dev     # 建置並開本機伺服器，同一個 Wi-Fi 的手機也能�
 | 資料 | 來源 | 授權 |
 |---|---|---|
 | 鎮界、海岸、道路、鐵路、市區街道 | © OpenStreetMap 貢獻者 | ODbL |
-| 地形陰影（畫底圖用） | AWS Terrain Tiles（Mapzen terrarium） | 各來源的開放授權 |
+| 地形陰影（畫底圖用） | [AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)（Mapzen terrarium）。台灣一帶的原始資料為 SRTM、GMTED2010、ETOPO1：SRTM and GMTED2010 terrain data courtesy of the U.S. Geological Survey；Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration | 公有領域（美國政府資料，依[來源說明](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)標示出處） |
 | 地點座標 | Google 地圖查詢後逐筆人工核對 | 只取用位置等事實資訊，每筆附 Google 地圖連結 |
 | 景點介紹 | 公開網路資料整理改寫，來源記在 `data/research/` | 只取用事實資訊 |
 | YouBike 站點 | YouBike 微笑單車公開站點資料 | 只取用站名與位置 |
