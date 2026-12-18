@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>通霄旅遊地圖樣稿</title>
+<meta name="claude:search" content="通霄旅遊地圖的五個手機樣稿：貼紙地圖、水彩大地圖、分區繪本、上圖下卡、主題路線。可以拖動、放大水彩地圖，點景點看小卡、導航和解說頁，比較後選一個方向。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+<main id="home" hidden></main>
+<div id="app" hidden>
+  <nav id="tabs" aria-label="切換版本"></nav>
+  <div id="stage"></div>
+  <section id="sheet" aria-live="polite" hidden></section>
+  <article id="detail" hidden></article>
+</div>
+<script src="map.js"></script>
+<script src="spots.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

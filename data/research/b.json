@@ -1,0 +1,629 @@
+{
+  "group": "B",
+  "spots": [
+    {
+      "id": "cihui",
+      "intro": "通霄人說的「大廟」，就在信義路上，從車站可以走過來。進廟前先在廣場回頭看整座屋頂，屋脊上的雙龍和入口的石雕龍柱，一高一低，各有細節。正殿供奉媽祖，兩旁還可找到千里眼和順風耳。這座廟陪著通霄走過地震和水災，也曾請雕刻師傅李金川參與修建。從廟口穿回市場一帶，還能順路逛逛街邊小店。",
+      "highlights": [
+        "屋脊上的雙龍",
+        "廟門兩側石雕龍柱",
+        "正殿的媽祖神龕"
+      ],
+      "facts": [
+        {
+          "k": "地址",
+          "v": "苗栗縣通霄鎮通西里信義路119號",
+          "source": "https://trfc.tw/temple/TWN011921",
+          "date": "不明"
+        },
+        {
+          "k": "主祀",
+          "v": "一樓主祀天上聖母，陪祀千里眼、順風耳等",
+          "source": "https://trfc.tw/temple/TWN011921",
+          "date": "不明"
+        },
+        {
+          "k": "怎麼去",
+          "v": "從通霄車站出站後，步行往信義路的慈惠宮；附近就是老街商圈",
+          "source": "https://www.miaolitravel.net/down.ashx?lang=2&sNo=10004639#page=30",
+          "date": "不明"
+        },
+        {
+          "k": "修建故事",
+          "v": "雕刻師傅李金川曾參與修建，朱銘少年時經父親安排拜李金川為師",
+          "source": "https://smiletaiwan.cw.com.tw/article/1724",
+          "date": "2019"
+        },
+        {
+          "k": "地方工藝",
+          "v": "客家文化資產網將通霄木雕產業的發展溯源至1950年慈惠宮擴建，李金川是當地木雕傳承的重要師傅",
+          "source": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2611&MenuID=9&SubID=27&pageNums=3",
+          "date": "2026-02"
+        }
+      ],
+      "photos": [
+        {
+          "file": "ref/photos/cihui/1.jpg",
+          "page": "https://o927603252.pixnet.net/blog/posts/16099482413",
+          "author": "老大",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "信義路慈惠宮廟埕與正面，可看屋脊雙龍"
+        },
+        {
+          "file": "ref/photos/cihui/2.jpg",
+          "page": "https://o927603252.pixnet.net/blog/posts/16099482413",
+          "author": "老大",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "正門近景，左右石雕龍柱及門內紅燈籠"
+        },
+        {
+          "file": "ref/photos/cihui/3.jpg",
+          "page": "https://o927603252.pixnet.net/blog/posts/16099482413",
+          "author": "老大",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "正殿神龕與懸掛在殿內的紅燈籠"
+        }
+      ],
+      "conflicts": [
+        "創建年有兩說：成大文史脈流稱1837年（https://deh.csie.ncku.edu.tw/poi_detail/7016），致理科大地方專題寫道光十三年、1833年（https://chihleeir.chihlee.edu.tw/bitstream/310993300Q/3006/2/%E9%80%9A%E9%9C%84%E7%A5%9E%E7%A4%BE%E4%B8%83%E5%A4%95%E7%A5%AD%E5%B0%88%E9%A1%8C.pdf#page=21）。"
+      ],
+      "unknown": [
+        "廟方現行開放時間與參觀收費公告，樣稿的每日06:00–20:00待確認。",
+        "對面及斜對面水煎包的現行營業情形。"
+      ]
+    },
+    {
+      "id": "shrine",
+      "intro": "從虎頭山公園沿著參道拾階，先會經過石鳥居和一排石燈籠，再走到紅磚拜殿。抬頭看看屋脊，兩端向上翹，中間卻嵌著一枚青天白日徽。這座神社建於日治時期，戰後拜殿改作忠烈祠，屋頂也跟著改了樣子，所以走一趟就能在同一棟建築上看到兩段歷史。原本供奉神明的本殿，如今還可看見留下的基座。",
+      "highlights": [
+        "石鳥居與石燈籠",
+        "紅磚拜殿與燕尾屋脊",
+        "本殿殘留的基座"
+      ],
+      "facts": [
+        {
+          "k": "年代",
+          "v": "1937年建成，2002年登錄為歷史建築",
+          "source": "https://nchdb.boch.gov.tw/assets/overview/historicalBuilding/20021126000003",
+          "date": "2002-11-26"
+        },
+        {
+          "k": "年代佐證",
+          "v": "1937年建成，2002年列為歷史建築",
+          "source": "https://tcmb.culture.tw/zh-tw/detail?id=203810&indexCode=Culture_Place",
+          "date": "不明"
+        },
+        {
+          "k": "周邊整建",
+          "v": "神社周邊整建後於2026年1月31日舉行開幕活動",
+          "source": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=931183",
+          "date": "2026-01-31"
+        },
+        {
+          "k": "費用",
+          "v": "免費參觀",
+          "source": "https://taiwangods.moi.gov.tw/html/Landscape/1_0011.aspx?i=36",
+          "date": "不明"
+        },
+        {
+          "k": "費用佐證",
+          "v": "免費進場",
+          "source": "https://tcmb.culture.tw/zh-tw/detail?id=203810&indexCode=Culture_Place",
+          "date": "不明"
+        },
+        {
+          "k": "怎麼去",
+          "v": "從通霄車站步行約十多分鐘到神社，沿參道往上有階梯",
+          "source": "https://playturn.tw/tongxiao-shrine/",
+          "date": "2026-11"
+        }
+      ],
+      "photos": [
+        {
+          "file": "ref/photos/shrine/1.jpg",
+          "page": "https://www.miaolitravel.net/Article.aspx?sNo=04004475",
+          "author": "苗栗縣政府文化觀光局（原頁未署名個別攝影者）",
+          "license": "政府網站資料開放宣告（政府開放資料，准予重製，須註明出處。https://miaolitravel.net/article.aspx?sNo=03007341）",
+          "use": "site",
+          "shows": "直線參道、兩側石燈籠及前方拜殿"
+        },
+        {
+          "file": "ref/photos/shrine/2.jpg",
+          "page": "https://www.miaolitravel.net/Article.aspx?sNo=04004475",
+          "author": "苗栗縣政府文化觀光局（原頁未署名個別攝影者）",
+          "license": "政府網站資料開放宣告（政府開放資料，准予重製，須註明出處。https://miaolitravel.net/article.aspx?sNo=03007341）",
+          "use": "site",
+          "shows": "石階上方的石鳥居，與周圍樹林的相對位置"
+        },
+        {
+          "file": "ref/photos/shrine/3.jpg",
+          "page": "https://www.icepanda74.com/tongxiao/",
+          "author": "艾思",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "從拜殿階梯正前方看紅磚牆、屋脊與徽飾"
+        }
+      ],
+      "conflicts": [],
+      "unknown": [
+        "拜殿室內開門時間，以及社務所、參拜人休憩所目前是否開放。內政部頁面仍載整修暫停開放，頁面無更新日期。"
+      ]
+    },
+    {
+      "id": "hutou",
+      "intro": "從通霄神社旁的步道再往上走，就到海拔約九十三公尺的虎頭山頂。站在觀景台，近處是通霄市街和田地，遠處是海岸線和臺灣海峽。山頂有一座像朝天砲管的紀念碑，旁邊擺著船錨。日俄戰爭時，日本海軍曾在這裡設望樓和無線電設施，後來才立起紀念碑。今天從山上往海面一看，便能想像當年為何選在這裡守望。",
+      "highlights": [
+        "砲管造型紀念碑",
+        "碑旁的大船錨",
+        "山頂俯瞰通霄街屋與海岸"
+      ],
+      "facts": [
+        {
+          "k": "山頂海拔",
+          "v": "約93公尺，舊稱虎嶼",
+          "source": "https://www.miaolitravel.net/Article.aspx?sNo=04004468",
+          "date": "不明"
+        },
+        {
+          "k": "碑的沿革",
+          "v": "1937年揭幕，2024年登錄為歷史建築",
+          "source": "https://tcmb.culture.tw/zh-tw/detail?id=20240401000001&indexCode=BOCH_CountryCulture_12",
+          "date": "2024-04-01"
+        },
+        {
+          "k": "年代佐證",
+          "v": "紀念碑建於1937年",
+          "source": "https://www.mnd.gov.tw/en/File/26691#page=3",
+          "date": "不明"
+        },
+        {
+          "k": "費用",
+          "v": "山頂歷史建築公開，無收費",
+          "source": "https://tcmb.culture.tw/zh-tw/detail?id=20240401000001&indexCode=BOCH_CountryCulture_12",
+          "date": "2024-04-01"
+        },
+        {
+          "k": "費用佐證",
+          "v": "虎頭山公園免門票",
+          "source": "https://travelss.net/2026/06/05/miaoli-tongxiao-day-trip-2026/",
+          "date": "2026-06-05"
+        },
+        {
+          "k": "怎麼去",
+          "v": "從通霄神社旁循上坡步道到山頂觀景台",
+          "source": "https://www.miaolitravel.net/down.ashx?lang=2&sNo=10005310#page=69",
+          "date": "不明"
+        }
+      ],
+      "photos": [
+        {
+          "file": "ref/photos/hutou/1.jpg",
+          "page": "https://www.miaolitravel.net/Article.aspx?sNo=04004468",
+          "author": "苗栗縣政府文化觀光局（原頁未署名個別攝影者）",
+          "license": "政府網站資料開放宣告（政府開放資料，准予重製，須註明出處。https://miaolitravel.net/article.aspx?sNo=03007341）",
+          "use": "site",
+          "shows": "山頂紀念碑全身、石座與旁邊的船錨"
+        },
+        {
+          "file": "ref/photos/hutou/2.jpg",
+          "page": "https://www.miaolitravel.net/Article.aspx?sNo=04004468",
+          "author": "苗栗縣政府文化觀光局（原頁未署名個別攝影者）",
+          "license": "政府網站資料開放宣告（政府開放資料，准予重製，須註明出處。https://miaolitravel.net/article.aspx?sNo=03007341）",
+          "use": "site",
+          "shows": "從山頂俯看通霄市街與遠處海面"
+        },
+        {
+          "file": "ref/photos/hutou/3.jpg",
+          "page": "https://www.icepanda74.com/tongxiao/",
+          "author": "艾思",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "山頂觀景座椅與欄杆，背景是通霄市街和海岸"
+        }
+      ],
+      "conflicts": [
+        "文化資產登錄記載俄國艦隊未經臺灣海峽（https://tcmb.culture.tw/zh-tw/detail?id=20240401000001&indexCode=BOCH_CountryCulture_12），《臺灣文獻》文章則轉述現地碑旁說明所載的望樓發現俄艦說（https://ws.th.gov.tw/002/TH/tjpdf20241015/var/www/html/new_site/05publish/03publishquery/02journal/tj/401065499.pdf#page=24）。"
+      ],
+      "unknown": [
+        "樣稿的神社至山頂670公尺未找到對應量測。",
+        "公園全天開放的現行管理公告。"
+      ]
+    },
+    {
+      "id": "flyingcow",
+      "intro": "從停車場往上走，眼前就是大片起伏的草坡。沿著圍欄慢慢走，可以看看乳牛怎麼低頭吃草，再到小動物區找山羊。想看小牛喝奶、試試擠牛奶，或等一群鴨子搖搖擺擺走過來，可以先看當天的場次。牧場從酪農經營發展成開放參觀的園區，逛完動物區，還可以在園內試試用牛奶做成的布丁，讓走累的腳歇一歇。",
+      "highlights": [
+        "草坡上吃草的乳牛",
+        "欄邊的山羊",
+        "鴨群遊行"
+      ],
+      "facts": [
+        {
+          "k": "地址",
+          "v": "苗栗縣通霄鎮南和里166號",
+          "source": "https://ezgo.ardswc.gov.tw/zh-tw/spot/149/",
+          "date": "不明"
+        },
+        {
+          "k": "開放",
+          "v": "08:00–19:00，活動依各自場次",
+          "source": "https://www.flyingcow.com.tw/information/",
+          "date": "不明"
+        },
+        {
+          "k": "門票",
+          "v": "全票280元、國小學童220元、65歲以上敬老票160元",
+          "source": "https://www.flyingcow.com.tw/information/",
+          "date": "不明"
+        },
+        {
+          "k": "票價佐證",
+          "v": "全票280元、國小220元、敬老160元",
+          "source": "https://bossfanofficial.com/local-guide-miaoli/flying-cow-ranch",
+          "date": "2026-12"
+        },
+        {
+          "k": "自然步道",
+          "v": "九層窩溪修繕，自然步道入口公告管制期間為2026-08-15至2026-12-31，主要動物區動線照常開放",
+          "source": "https://www.flyingcow.com.tw/",
+          "date": "不明"
+        },
+        {
+          "k": "管制佐證",
+          "v": "旅遊網轉述相同工期與自然步道入口管制",
+          "source": "https://blog.easytravel.com.tw/fei-niu-ranch-nearby-old-street-day-trip-food-guide/",
+          "date": "2026-12"
+        },
+        {
+          "k": "怎麼去",
+          "v": "通霄車站可轉搭計程車，官網估車程約15分鐘",
+          "source": "https://www.flyingcow.com.tw/information/index.php?index_id=4",
+          "date": "不明"
+        }
+      ],
+      "photos": [
+        {
+          "file": "ref/photos/flyingcow/1.jpg",
+          "page": "https://www.miaolitravel.net/Article.aspx?sNo=04004479",
+          "author": "苗栗縣政府文化觀光局（原頁未署名個別攝影者）",
+          "license": "政府網站資料開放宣告（政府開放資料，准予重製，須註明出處。https://miaolitravel.net/article.aspx?sNo=03007341）",
+          "use": "site",
+          "shows": "牧場的起伏草坡與林間紅頂農舍"
+        },
+        {
+          "file": "ref/photos/flyingcow/2.jpg",
+          "page": "https://bunnyann.tw/miaoli-cattle-ranch/",
+          "author": "小兔小安",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "有木欄杆圍住的牧場草地、棚舍與羊群"
+        },
+        {
+          "file": "ref/photos/flyingcow/3.jpg",
+          "page": "https://bunnyann.tw/miaoli-cattle-ranch/",
+          "author": "小兔小安",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "紅屋頂棚舍前聚在草地與步道上的白鴨"
+        },
+        {
+          "file": "ref/photos/flyingcow/4.jpg",
+          "page": "https://bunnyann.tw/miaoli-cattle-ranch/",
+          "author": "小兔小安",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "兩頭牛在草坡上吃草，後方是紅屋頂農舍和樹林"
+        }
+      ],
+      "conflicts": [],
+      "unknown": [
+        "2027年起自然步道實際恢復開放日期。"
+      ]
+    },
+    {
+      "id": "saltpath",
+      "intro": "挑鹽古道在通霄南和里與銅鑼九湖村交界。早年挑夫從海邊把鹽送進山裡，回來時又帶著茶葉和木炭下山。現在還能走進低海拔的樹林，看見一塊塊圓石排成的階梯，也有踩在泥土和落葉上的路段。相思樹和油桐沿路遮蔭，有些階面略斜，雨後會滑。古道分成上下兩段，走到苗38線要先出林，再找下一段的入口。",
+      "highlights": [
+        "圓卵石鋪成的階梯",
+        "相思樹與油桐的林蔭",
+        "林下的土徑與蕨類"
+      ],
+      "facts": [
+        {
+          "k": "通霄端",
+          "v": "南和里苗38線約4.5K進入下段，約5.5K接回公路",
+          "source": "https://hch.hakka.gov.tw/reportdetail.asp?ArID=2609&MenuID=10&SubID=28&pageNums=6",
+          "date": "2023"
+        },
+        {
+          "k": "歷史",
+          "v": "清代通霄往內山的運鹽通道，回程搬運茶葉與木炭等物資",
+          "source": "https://tcmb.culture.tw/zh-tw/detail?id=236479&indexCode=Culture_Route",
+          "date": "不明"
+        },
+        {
+          "k": "年代佐證",
+          "v": "清代通霄、銅鑼之間的貨物運輸要道",
+          "source": "https://www.hpa.gov.tw/EngPages/Detail.aspx?nodeid=555&pid=9137",
+          "date": "2026-03-26"
+        },
+        {
+          "k": "路程",
+          "v": "下段約300公尺，上段約700公尺；接駁公路另計",
+          "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376450000a_000379",
+          "date": "2026-11-23"
+        },
+        {
+          "k": "最新官方營運資料",
+          "v": "2026-11-23的觀光資料標示每日開放，查至2026-12-12仍未確認12月的現場狀態（單一來源）",
+          "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376450000a_000379",
+          "date": "2026-11-23"
+        },
+        {
+          "k": "維護紀錄",
+          "v": "林業保育署新竹分署於苗38線5.4K入口周邊進行手作維護",
+          "source": "https://www.forest.gov.tw/news/0079269",
+          "date": "2026-09-17"
+        }
+      ],
+      "photos": [
+        {
+          "file": "ref/photos/saltpath/1.jpg",
+          "page": "https://www.miaolitravel.net/Article.aspx?sNo=04004896",
+          "author": "苗栗縣政府文化觀光局（原頁未署名個別攝影者）",
+          "license": "政府網站資料開放宣告（政府開放資料，准予重製，須註明出處。https://miaolitravel.net/article.aspx?sNo=03007341）",
+          "use": "site",
+          "shows": "林蔭下的上坡卵石階，能見石面、坡度和樹冠"
+        },
+        {
+          "file": "ref/photos/saltpath/2.jpg",
+          "page": "https://www.miaolitravel.net/Article.aspx?sNo=04004896",
+          "author": "苗栗縣政府文化觀光局（原頁未署名個別攝影者）",
+          "license": "政府網站資料開放宣告（政府開放資料，准予重製，須註明出處。https://miaolitravel.net/article.aspx?sNo=03007341）",
+          "use": "site",
+          "shows": "苗38線旁的挑鹽古道解說牌、木欄杆和入林位置"
+        },
+        {
+          "file": "ref/photos/saltpath/3.jpg",
+          "page": "https://www.tonyhuang39.com/tony0879/tony0879.html",
+          "author": "Tony（黃育智）",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "長條卵石路往林深處轉彎，路兩側可見蕨類和密林"
+        },
+        {
+          "file": "ref/photos/saltpath/4.jpg",
+          "page": "https://www.tonyhuang39.com/tony0879/tony0879.html",
+          "author": "Tony（黃育智）",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "貼近石階的角度，圓卵石排列和林下落葉清楚"
+        }
+      ],
+      "conflicts": [
+        "樣稿寫入口在城南里。城南里三鄰是歷史上的鹽館埔；現今通霄端下段入口為南和里苗38線約4.5K。地圖存的是觀光資料的通霄與銅鑼交界景點座標24.4447694、120.7501979，和4.5K入口是不同用途的標記。https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376450000a_000379 https://hch.hakka.gov.tw/reportdetail.asp?ArID=2609&MenuID=10&SubID=28&pageNums=6",
+        "縣府觀光資料估單程約30分鐘，健行筆記列20分鐘。https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376450000a_000379 https://www.hiking.biji.co/index.php?act=detail&id=618&q=trail",
+        "國健署列健走路線約1公里、歷史路線約4公里；客家文化資產網分上段700公尺及下段300公尺，國家文化記憶庫則估古道本體只保留數百公尺，計算口徑未必相同。https://www.hpa.gov.tw/EngPages/Detail.aspx?nodeid=555&pid=9137 https://hch.hakka.gov.tw/reportdetail.asp?ArID=2609&MenuID=10&SubID=28&pageNums=6 https://tcmb.culture.tw/zh-tw/detail?id=236479&indexCode=Culture_Route",
+        "縣府觀光資料把1237階與挑鹽古道連述；Tony的自然人文旅記指1237階是虎頭崁古道的礱鉤崎舊石路，並將其與通往三義方向的挑鹽古道區分。https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376450000a_000379 https://www.tonyhuang39.com/tony0879/tony0879.html"
+      ],
+      "unknown": [
+        "4.5K入口現行車位與正式停車位置。",
+        "2026-12-12當天有無臨時管制，以及飛牛牧場支線目前是否可通行。",
+        "觀光資料勾選需入場相關費用，費額和收費說明留空，未查到費用依據。"
+      ]
+    },
+    {
+      "id": "mfz",
+      "intro": "走到通霄仁愛路，可以在明芳珍的櫃上看看兩種在地老餅。圓圓的肚臍餅中間留著一點凹痕，像人的肚臍。店裡的大圓餅叫古早肉餅，師傅把調味的豬油丁鋪在餅面，烤出金黃的外皮和油蔥香。店是徐正雄在通霄創立的，老手藝由家人接著做。現在到門市，還能看到這些老口味和已裝盒的糕餅，適合帶回家切開與家人分著吃。",
+      "highlights": [
+        "圓餅中央凹下的肚臍",
+        "傳統客家肉餅",
+        "門市陳列的盒裝糕餅"
+      ],
+      "facts": [
+        {
+          "k": "地址",
+          "v": "苗栗縣通霄鎮仁愛路42號",
+          "source": "https://www.mfz.com.tw/blank",
+          "date": "不明"
+        },
+        {
+          "k": "營業",
+          "v": "08:00–18:00，週一不定時公休，也可能特休",
+          "source": "https://www.mfz.com.tw/blank",
+          "date": "不明"
+        },
+        {
+          "k": "電話",
+          "v": "037-752287，可先確認當日營業",
+          "source": "https://www.mfz.com.tw/blank",
+          "date": "不明"
+        },
+        {
+          "k": "年代",
+          "v": "1951年由徐正雄在通霄創立",
+          "source": "https://www.mfz.com.tw/",
+          "date": "不明"
+        },
+        {
+          "k": "年代佐證",
+          "v": "創立於1951年",
+          "source": "https://food.gotoformosa.com/FBaxJ",
+          "date": "不明"
+        },
+        {
+          "k": "招牌",
+          "v": "肚臍餅和傳統客家肉餅",
+          "source": "https://www.miaolitravel.net/down.ashx?lang=2&sNo=10004639#page=32",
+          "date": "不明"
+        },
+        {
+          "k": "古早肉餅",
+          "v": "店家招牌用調味豬油丁鋪在餅面烘烤，配方不含滷肉",
+          "source": "https://www.agriharvest.tw/archives/138430/",
+          "date": "2026-09-01"
+        }
+      ],
+      "photos": [
+        {
+          "file": "ref/photos/mfz/1.jpg",
+          "page": "https://www.miaolitravel.net/down.ashx?lang=2&sNo=10004639#page=32",
+          "author": "苗栗縣政府文化觀光局（原頁未署名個別攝影者）",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "明芳珍門市內部，木製展示櫃與桌上陳列的糕餅"
+        },
+        {
+          "file": "ref/photos/mfz/2.jpg",
+          "page": "https://maxm43.blogspot.com/2017/03/blog-post_13.html",
+          "author": "max",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "拆盒後的明芳珍肚臍餅，可看出外皮與中央凹痕"
+        }
+      ],
+      "conflicts": [
+        "樣稿只列公休不固定；店家官網另明列週一不定時公休及不定期特休。https://www.mfz.com.tw/blank"
+      ],
+      "unknown": []
+    },
+    {
+      "id": "nianqing",
+      "intro": "通霄中正路這間小咖啡店，原來是店主外公的自行車店。外公名字有個「清」字，店名「念清居」就把那份想念留下來。進門可以抬頭找掛著的自行車，再看牆上用單車零件拼成的裝飾，往裡還看得到老屋的磨石子樓梯。如今吧台賣的是手沖咖啡，想試冰的，可以問問店裡那杯先用熱水沖、再用冰塊快速冷卻的冰手沖。",
+      "highlights": [
+        "高掛的自行車裝置",
+        "老屋磨石子樓梯",
+        "手沖咖啡吧台"
+      ],
+      "facts": [
+        {
+          "k": "地址",
+          "v": "苗栗縣通霄鎮通東里中正路19之5號1樓",
+          "source": "https://store.miaoli-youths.com/vote/%E8%AA%A0%E8%B1%86%E5%92%96%E5%95%A1%E5%BF%B5%E6%B8%85%E5%B1%85_11/",
+          "date": "不明"
+        },
+        {
+          "k": "特色",
+          "v": "由外公的自行車店改成，保留單車裝置與磨石子樓梯",
+          "source": "https://www.cbda.org.tw/magazine/Post/1579",
+          "date": "不明"
+        },
+        {
+          "k": "怎麼去",
+          "v": "通霄火車站出站步行約5分鐘",
+          "source": "https://www.cbda.org.tw/magazine/Post/1579",
+          "date": "不明"
+        },
+        {
+          "k": "電話",
+          "v": "0981-328601，可先確認營業",
+          "source": "https://www.cbda.org.tw/magazine/Post/1579",
+          "date": "不明"
+        }
+      ],
+      "photos": [
+        {
+          "file": "ref/photos/nianqing/1.jpg",
+          "page": "https://blog.udn.com/shiow/171220178",
+          "author": "黑手黨（shiow）",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "中正路老屋店面、木框門與圓形玻璃標誌"
+        },
+        {
+          "file": "ref/photos/nianqing/2.jpg",
+          "page": "https://www.cbda.org.tw/magazine/Post/1579",
+          "author": "鍾采芳",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "入口懸掛的自行車和下方木架"
+        },
+        {
+          "file": "ref/photos/nianqing/3.jpg",
+          "page": "https://blog.udn.com/shiow/171220178",
+          "author": "黑手黨（shiow）",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "店內老屋樓梯和樓梯下方的陳列"
+        }
+      ],
+      "conflicts": [
+        "樣稿寫09:00–18:00、週一休。兩個餐飲名錄列週二至五09:00–18:00、週末09:00–19:00、週一休（https://food.timetables.tw/restaurant/ChIJNTz_-2sJaTQR2oHZD4od604/ https://footinder.com.tw/%E8%8B%97%E6%A0%97%E7%B8%A3%E9%80%9A%E9%9C%84%E9%8E%AE/91790/）；《熱血雜誌》列週二至五08:00–18:00、週末09:00–17:00（https://www.cbda.org.tw/magazine/Post/1579）。"
+      ],
+      "unknown": [
+        "店家目前公開可查的正式營業時段。"
+      ]
+    },
+    {
+      "id": "santend",
+      "intro": "上田咖啡在通霄福興里的山路旁，沿著入口進去，先看到樟樹林，再看到林間的咖啡館。建築留了大片窗戶和半戶外座位，坐在屋簷下，視線穿過一根根樹幹，仍能看到窗外的綠意。經營者原先在臺中做咖啡豆生意，這裡也能喝到店裡自家烘焙的咖啡。從飛牛牧場一帶逛過來，可以坐下吃點東西，順便在樹下歇歇腳。",
+      "highlights": [
+        "一排排樟樹與林間草地",
+        "咖啡館大片落地窗",
+        "屋簷下的半戶外座位"
+      ],
+      "facts": [
+        {
+          "k": "地址",
+          "v": "苗栗縣通霄鎮福興里九鄰93之1號",
+          "source": "https://www.santend.com/pages/%E4%B8%8A%E7%94%B0%E5%92%96%E5%95%A1%E4%BC%91%E9%96%92%E8%8E%8A%E5%9C%92%E8%B3%87%E8%A8%8A",
+          "date": "不明"
+        },
+        {
+          "k": "營業",
+          "v": "平日10:00–18:00，假日09:00–18:00",
+          "source": "https://www.santend.com/pages/%E4%B8%8A%E7%94%B0%E5%92%96%E5%95%A1%E4%BC%91%E9%96%92%E8%8E%8A%E5%9C%92%E8%B3%87%E8%A8%8A",
+          "date": "不明"
+        },
+        {
+          "k": "公休",
+          "v": "週三休，遇國定假日或例假日照常營業",
+          "source": "https://www.santend.com/pages/%E4%B8%8A%E7%94%B0%E5%92%96%E5%95%A1%E4%BC%91%E9%96%92%E8%8E%8A%E5%9C%92%E8%B3%87%E8%A8%8A",
+          "date": "不明"
+        },
+        {
+          "k": "特色",
+          "v": "莊園採開放式建築，有樹林環繞的戶外座位",
+          "source": "https://www.miaolitravel.net/down.ashx?lang=2&sNo=10005310#page=71",
+          "date": "不明"
+        },
+        {
+          "k": "電話",
+          "v": "037-783798",
+          "source": "https://www.santend.com/pages/%E4%B8%8A%E7%94%B0%E5%92%96%E5%95%A1%E4%BC%91%E9%96%92%E8%8E%8A%E5%9C%92%E8%B3%87%E8%A8%8A",
+          "date": "不明"
+        }
+      ],
+      "photos": [
+        {
+          "file": "ref/photos/santend/1.jpg",
+          "page": "https://www.santend.com/",
+          "author": "上田咖啡休閒莊園",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "木質入口招牌、莊園名稱和停車方向"
+        },
+        {
+          "file": "ref/photos/santend/2.jpg",
+          "page": "https://www.santend.com/",
+          "author": "上田咖啡休閒莊園",
+          "license": "未授權，只供參考",
+          "use": "ref",
+          "shows": "樟樹林間的莊園外觀，能看出窗面與樹木位置"
+        }
+      ],
+      "conflicts": [
+        "樣稿和遊記寫樟樹林約兩千多坪（https://camille7531.pixnet.net/blog/posts/5064644988），苗栗縣府刊物寫六千多坪（https://www.miaolitravel.net/down.ashx?lang=2&sNo=10004641#page=57），資料未註明量測範圍。"
+      ],
+      "unknown": [
+        "每年桐花實際花期和莊園最新停車資訊。"
+      ]
+    }
+  ],
+  "extra": {
+    "saltpath_access": "入口：通霄端走南和里苗38線約4.5K進下段，約5.5K接回公路，沿公路再走一百多公尺可接上段；2026-09-17林業保育署稱維護點在5.4K入口周邊。銅鑼端約在苗38線7K、九華山大興善寺附近。https://hch.hakka.gov.tw/reportdetail.asp?ArID=2609&MenuID=10&SubID=28&pageNums=6 https://www.forest.gov.tw/news/0079269 https://www.hiking.biji.co/index.php?act=detail&id=618&q=trail\n里程與時間：下段約300公尺，上段約700公尺，兩段約1公里，段間另走一小段公路。健行筆記估單程20分鐘，觀光資料估30分鐘。若從同一端取車，另計折返時間。https://www.hiking.biji.co/index.php?act=detail&id=618&q=trail https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376450000a_000379\n路況：有卵石階、石階和土徑，走在低海拔樹林，雨後石頭和泥地可能濕滑。https://www.hiking.biji.co/index.php?act=detail&id=618&q=trail https://www.hpa.gov.tw/EngPages/Detail.aspx?nodeid=555&pid=9137\n封閉：2026-11-23觀光資料列每日開放、正常營運（單一來源）；截至2026-12-12未查到較新封閉公告，也無法確認當天現場狀況。健行筆記曾報導通往飛牛牧場的支線有倒木（2021-05-08），目前能否通行待查。https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376450000a_000379 https://www.hiking.biji.co/index.php?act=detail&id=618&q=trail\n開車：可開車到苗38線的入口附近。自國道3號通霄交流道轉縣道121，再依指標接苗38線找4.5K入口；銅鑼端可從台13線接苗38線，經九華山大興善寺再往7K附近。4.5K入口的正式停車位置及可用車位待確認。https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376450000a_000379 https://www.hiking.biji.co/index.php?act=detail&id=618&q=trail"
+  }
+}

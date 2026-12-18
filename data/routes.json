@@ -1,0 +1,35 @@
+[
+{"id":"street","name":"通霄老街與虎頭山","tagline":"水煎包、媽祖廟、古早肉餅、神社、看海","color":"#b8660a","hero":"mfz",
+ "train":[{"say":"查火車","to":"2170"}],
+ "avoid":{"days":[1],"say":"避開週一，念清居公休"},
+ "stops":[
+  {"spot":"食47","name":"水煎包","say":"三家都推，挑一家。只賣早上，賣完就收。",
+   "picks":[{"id":"食47","say":"媽祖廟正對面"},{"id":"食48","say":"媽祖廟斜對面"},{"id":"食46","say":"光復路上"}]},
+  {"spot":"cihui","leg":{"mode":"walk","say":"煎包店就在廟旁邊，走路就到"}},
+  {"spot":"mfz","leg":{"mode":"walk","say":"走路過去，很近"}},
+  {"spot":"食50","name":"午餐","say":"三種口味，挑一家。","leg":{"mode":"walk","say":"都在老街附近，走路就到"},
+   "picks":[{"id":"食50","say":"米糕，要早點去"},{"id":"食51","say":"麵"},{"id":"食52","say":"臭豆腐，中午人多"}]},
+  {"spot":"shrine","name":"燈籠牆、日式老屋、通霄神社","say":"先走過掛滿紅白藍燈籠的步道，在外面看黑木牆的老屋，再上去看神社。","leg":{"mode":"walk","say":"往虎頭山走，最後一段是石階"}},
+  {"spot":"hutou","leg":{"mode":"walk","say":"從神社旁的步道往上走，有階梯"}},
+  {"spot":"nianqing","leg":{"mode":"walk","say":"下山走回老街"}}],
+ "todo":[]},
+{"id":"farm","name":"飛牛牧場","tagline":"草原乳牛、牛奶火鍋、小鴨、上田咖啡","color":"#3f7d30","hero":"flyingcow",
+ "train":[{"say":"查火車","to":"2170"}],
+ "avoid":{"days":[3],"say":"避開週三，上田咖啡公休"},
+ "stops":[
+  {"spot":"flyingcow","say":"看乳牛、看擠牛奶，中午吃牛奶火鍋，下午餵羊、看小鴨散步。場次會變，到了先問。"},
+  {"spot":"santend","leg":{"mode":"car","say":"自己開車，或請牧場幫忙叫計程車"}}],
+ "todo":[]},
+{"id":"mazu","name":"白沙屯媽祖與新埔","tagline":"拱天宮、集市、大鹽瓶、木造車站","color":"#b93a2b","hero":"gongtian",
+ "train":[{"say":"查去程火車","to":"2150"},{"say":"查回程火車","from":"2160"}],
+ "avoid":{"days":[1],"say":"避開週一，臺鹽公休"},
+ "stops":[
+  {"spot":"景05"},
+  {"spot":"gongtian","name":"拱天宮、集市","say":"先拜媽祖，抬頭看屋頂的龍。廟前就是集市，假日攤子最多。","leg":{"mode":"walk","min":15,"say":"出車站往北走"}},
+  {"spot":"食69","name":"午餐","say":"兩家挑一家。","leg":{"mode":"walk","say":"這是到牛肉麵的距離，滷肉飯就在廟附近"},
+   "picks":[{"id":"食69","say":"先打 037-791616"},{"id":"食70","say":"廟附近"}]},
+  {"spot":"salt","leg":{"mode":"bike","via":"景05","say":"先回白沙屯車站借 YouBike"}},
+  {"spot":"qiumao","leg":{"mode":"bike","say":"騎 YouBike，那裡可以還車"}},
+  {"spot":"xinpu","leg":{"mode":"walk","say":"還了車走過去"}}],
+ "todo":[]}
+]

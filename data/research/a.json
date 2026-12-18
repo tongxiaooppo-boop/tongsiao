@@ -1,0 +1,439 @@
+{
+ "group": "A",
+ "spots": [
+  {
+   "id": "heart",
+   "intro": "新埔路通往嶺頂福德祠的山路，來回彎成一個大大的愛心。開車上山時看不出來，要停好車、走到路旁高處往下看，才看得到完整的形狀，遠處還有台灣海峽。這條路本來就是給車子走的，拍照時請站在路邊，不要站到路中間。山坡很陡，不要為了撿東西或拍照爬下山谷。往上走約一公里有嶺頂瞭望臺和福德祠，有步道可以散步，傍晚也能在那裡看海。",
+   "highlights": [
+    "山路的彎道從高處看是一顆愛心",
+    "背景是台灣海峽，天氣好看得很遠",
+    "往上有嶺頂瞭望臺和福德祠，可散步"
+   ],
+   "facts": [
+    {
+     "k": "開放",
+     "v": "全天，免門票（路邊空地臨停，無遮蔽）",
+     "source": "https://travel.yam.com/article/127854",
+     "date": "2022-05"
+    },
+    {
+     "k": "位置",
+     "v": "通霄鎮新埔路往嶺頂福德祠途中；從山下開車到心形公路觀景點約 1 公里，再上去約 600 公尺是嶺頂瞭望臺（單一來源）",
+     "source": "https://travel.yam.com/article/127854",
+     "date": "2022-05"
+    },
+    {
+     "k": "怎麼去",
+     "v": "台61線通霄連絡道往南接台1線，左轉新埔路，看到「嶺頂福德祠」指標約150公尺右轉，上山約1.5公里（單一來源）",
+     "source": "https://www.chinatimes.com/realtimenews/20210814002023-260421",
+     "date": "2021-08-14"
+    },
+    {
+     "k": "看愛心的位置",
+     "v": "導航終點拍不出愛心；報導說要走到高處往下看，在台電電桿旁、路邊水泥塊後面往上走十幾公尺的平地。另一報導說在福德祠前約500公尺的彎道（兩種說法，見 conflicts）",
+     "source": "https://news.ltn.com.tw/news/life/breakingnews/4002748",
+     "date": "2022-07-24"
+    },
+    {
+     "k": "提醒：安全",
+     "v": "2020年9月曾有遊客為撿空拍機墜落山谷身亡，坡面陡峭，不要下切山坡",
+     "source": "https://news.tvbs.com.tw/local/1384374",
+     "date": "2020-09-12"
+    },
+    {
+     "k": "提醒：停車",
+     "v": "路窄，路邊只能停一台、會車不易，不要影響來往車輛；建議停福德祠下方停車場再走上來",
+     "source": "https://news.ltn.com.tw/news/life/breakingnews/4002748",
+     "date": "2022-07-24"
+    }
+   ],
+   "photos": [
+    {
+     "file": "ref/photos/heart/1.jpg",
+     "page": "https://www.walkerland.com.tw/article/view/204197",
+     "author": "1817BOX（WalkerLand 轉載）",
+     "license": "未授權，只供參考",
+     "use": "ref",
+     "shows": "從路旁高處往下看，S 形彎道和遠處海面，只拍到愛心的一部分"
+    },
+    {
+     "file": "ref/photos/heart/2.jpg",
+     "page": "https://siouteng0822.pixnet.net/blog/post/56923363",
+     "author": "阿修的小旅行",
+     "license": "未授權，只供參考",
+     "use": "ref",
+     "shows": "從高處往下看彎道，背景是海與農地，路上有一人可比例"
+    },
+    {
+     "file": "ref/photos/heart/3.jpg",
+     "page": "https://travel.yam.com/article/127854",
+     "author": "果果愛 Fruitlove",
+     "license": "未授權，只供參考",
+     "use": "ref",
+     "shows": "從山坡往下看兩段彎道與海，畫愛心的位置參考"
+    },
+    {
+     "file": "ref/photos/heart/4.jpg",
+     "page": "https://www.chinatimes.com/realtimenews/20210814002023-260421",
+     "author": "中國時報",
+     "license": "未授權，只供參考",
+     "use": "ref",
+     "shows": "站在草坡高處，彎道在前方；遊客背對鏡頭比愛心手勢"
+    }
+   ],
+   "conflicts": [
+    "看愛心的位置：中國時報(2021-08)說在台電『錢厝支40』電桿前，跨過路邊左側水泥塊往上走十幾公尺；自由時報(2022-07)說在嶺頂福德祠前約500公尺的彎道；yam 遊記(2022-05)說導航點拍不出來，要從有圍起來的旁邊小路上去到電線桿後面的樹旁。三種說法是否同一處不確定",
+    "距離：樣稿寫『離新埔車站約 2.1 公里』。遊記只說山下開車到觀景點約 1 公里；座標直線距離約 1.2 公里。2.1 公里（路程）未找到來源核實",
+    "福德祠名稱：不同來源寫嶺頂福德祠、嶺頂福神祠、嶺頂土地公廟，應為同一處"
+   ],
+   "unknown": [
+    "照片：找不到可放網站的授權照片（維基共享資源搜尋心形公路、嶺頂、愛心公路無結果），4 張都是參考用。4 張都沒有拍到完整的愛心外形，只拍到其中的彎道，畫圖時要靠『愛心形狀』的描述與座標自行構圖；若要完整愛心需空拍圖（空拍墜崖事故見安全提醒），建議之後自己用地圖衛星圖描形",
+    "目前有無封閉、停車管制：沒有找到官方公告",
+    "官方（鎮公所、縣府）對此地的介紹：沒找到"
+   ]
+  },
+  {
+   "id": "gongtian",
+   "intro": "拱天宮是白沙屯的媽祖廟，當地人叫白沙屯媽祖。清朝同治2年（1863年）村民集資蓋起最早的小土房，供奉媽祖，後來才一次次重建成現在的樣子。每年媽祖會徒步到北港朝天宮進香，沒有固定路線和日期，要看轎子自己往哪走，這項習俗是國家重要民俗文化資產。進香的轎子外面罩著粉紅色帆布，人們叫它粉紅超跑。廟前有成排的小吃攤，抬頭看屋頂，有許多彩色的龍和人物。",
+   "highlights": [
+    "屋頂有很多彩色的龍和人物，抬頭看",
+    "廟裡的天花板有一圈圈金色雕花",
+    "廟前小吃攤成排，逛完廟順便吃"
+   ],
+   "facts": [
+    {
+     "k": "開放",
+     "v": "每天 05:00–21:30（單一來源）",
+     "source": "https://supertaste.tvbs.com.tw/travel/352666",
+     "date": "不明"
+    },
+    {
+     "k": "地址",
+     "v": "苗栗縣通霄鎮白東里2鄰白東8號",
+     "source": "https://zh.wikipedia.org/wiki/白沙屯拱天宮",
+     "date": "2026"
+    },
+    {
+     "k": "年代",
+     "v": "1863年（同治2年）村民集資建土埆厝，為拱天宮前身；1935年地震受損，隔年再修",
+     "source": "https://www.ettoday.net/news/20260415/3149647.htm",
+     "date": "2026-04-15"
+    },
+    {
+     "k": "年代",
+     "v": "1863年（同治2年）完工，維基引用聯合報、中國時報等",
+     "source": "https://zh.wikipedia.org/wiki/白沙屯拱天宮",
+     "date": "2026"
+    },
+    {
+     "k": "進香",
+     "v": "徒步前往北港朝天宮，2011年被指定為國家重要民俗文化資產，沒有固定路線和日期；2026年4月12日深夜從拱天宮起駕、4月20日返回，共8天7夜",
+     "source": "https://health.tvbs.com.tw/life/360804",
+     "date": "2026"
+    },
+    {
+     "k": "費用",
+     "v": "免費（廟宇，未見收費說明；單一來源）",
+     "source": "https://supertaste.tvbs.com.tw/travel/352666",
+     "date": "不明"
+    }
+   ],
+   "photos": [
+    {
+     "file": "ref/photos/gongtian/1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Baishatun_Gong_Tian_Temple-02.2024-08-27.jpg",
+     "author": "阿道",
+     "license": "CC BY-SA 4.0",
+     "use": "site",
+     "shows": "廟前正面，屋頂剪黏和前方小吃攤"
+    },
+    {
+     "file": "ref/photos/gongtian/2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Baishatun_Gong_Tian_Temple-06.2024-08-27.jpg",
+     "author": "阿道",
+     "license": "CC BY-SA 4.0",
+     "use": "site",
+     "shows": "殿內二樓欄杆與紅色柱子"
+    },
+    {
+     "file": "ref/photos/gongtian/3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Baishatun_Gong_Tian_Temple-07.2024-08-27.jpg",
+     "author": "阿道",
+     "license": "CC BY-SA 4.0",
+     "use": "site",
+     "shows": "殿內紅柱與樓層"
+    },
+    {
+     "file": "ref/photos/gongtian/4.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ceiling_of_Baishatun_Gong_Tian_Temple-01.2024-08-27.jpg",
+     "author": "阿道",
+     "license": "CC BY-SA 4.0",
+     "use": "site",
+     "shows": "殿內圓形藻井天花板"
+    }
+   ],
+   "conflicts": [
+    "樣稿寫『進香從這裡起駕』：2026年報導確實寫『從拱天宮登轎出發』，無衝突",
+    "創建年：維基條目開頭寫『可追溯至乾隆年間』，又寫『1863年完工』；ETtoday寫1863年蓋土埆厝。兩者說法層次不同，建議只用1863年"
+   ],
+   "unknown": [
+    "YouBike 站、『從白沙屯車站走路約 17 分鐘』：沒有查到來源",
+    "開放時間只有單一來源，未找到廟方官網",
+    "屋頂是否為『鳳凰和龍』：照片可見龍與人物，鳳凰未能確認"
+   ]
+  },
+  {
+   "id": "salt",
+   "intro": "這裡是通霄精鹽廠，也是台灣目前唯一還在做食用鹽的工廠，開放成免費參觀的園區。鹽來館用『一滴海水的旅程』講鹽怎麼做出來，也有做彩色鹽的手作課。外面有鹽宗夙沙氏的雕像、鹽的故鄉大石碑，還有一個很大的鹽包模型和一個很大的水瓶模型可以拍照。夏天有戲水廣場，園區也有海洋溫泉泡腳池，把海水加熱流過小溪，可以免費泡腳。",
+   "highlights": [
+    "鹽來館看鹽怎麼從海水變出來",
+    "免費海洋溫泉泡腳溪",
+    "鹽包和水瓶的大模型，可以合照"
+   ],
+   "facts": [
+    {
+     "k": "費用",
+     "v": "免費參觀，泡腳區與戲水廣場也免費",
+     "source": "https://bunnyann.tw/bunnyann1102024",
+     "date": "2026-07-21"
+    },
+    {
+     "k": "費用",
+     "v": "免費入園，免門票",
+     "source": "https://travel.yam.com/article/128306",
+     "date": "2022-06-29"
+    },
+    {
+     "k": "開放",
+     "v": "平日 08:10–17:00，假日 08:30–17:00；鹽來館週一公休（兩種以上說法，見 conflicts）",
+     "source": "https://travel.yam.com/article/112203",
+     "date": "2019-04-09"
+    },
+    {
+     "k": "地址",
+     "v": "苗栗縣通霄鎮內島里122號，電話 037-792121#825",
+     "source": "https://tesf.tybio.com.tw",
+     "date": "不明"
+    },
+    {
+     "k": "設施",
+     "v": "官網景點設施：鹽來館、海洋溫泉泡腳溪、親水廣場（2015年底完工，親子戲水池）、日式庭園、夙沙氏雕像、鹽的故鄉石碑、巨型鹽包與鹼性離子水瓶模型",
+     "source": "https://tesf.tybio.com.tw/scenic.htm",
+     "date": "不明"
+    },
+    {
+     "k": "年代",
+     "v": "園區2011年設立（官網）",
+     "source": "https://tesf.tybio.com.tw",
+     "date": "不明"
+    },
+    {
+     "k": "提醒",
+     "v": "泡腳池供水 09:00–16:00，水溫約46度；戲水廣場地面濕滑",
+     "source": "https://travel.yam.com/article/128306",
+     "date": "2022-06-29"
+    }
+   ],
+   "photos": [
+    {
+     "file": "ref/photos/salt/1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Office_of_Taiyen_Tongxiao_Tourism_Factory.JPG",
+     "author": "SSR2000",
+     "license": "CC BY-SA 3.0",
+     "use": "site",
+     "shows": "精鹽廠行政大樓"
+    },
+    {
+     "file": "ref/photos/salt/2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:台鹽鹽來館.jpg",
+     "author": "B2322858",
+     "license": "CC BY-SA 3.0",
+     "use": "site",
+     "shows": "鹽來館入口"
+    }
+   ],
+   "conflicts": [
+    "開放時間：tvbs 食尚玩家寫週一至五 08:00–17:00、週六日 08:30–17:00；yam(2019) 寫平日 08:10–17:00、假日 08:30–17:00，鹽來館週一公休；yam(2022) 寫假日 08:30–16:30；bunnyann(2026) 寫全年無休。樣稿寫『週二至五 08:00–16:30、週六日 08:30–17:00、週一休』，與以上都不完全相同，官網入場資訊頁抓不到內容",
+    "樣稿寫『大鹽瓶噴水池』：官網寫的是鹽來館前的巨型鹽包模型、石碑旁的鹼性離子水瓶模型，以及親水廣場的戲水池（官網未寫噴水柱；yam(2022) 說整點有水柱）。『大鹽瓶噴水池』應是把水瓶模型和戲水池併在一起，建議改寫",
+    "樣稿寫『YouBike 約 5 分鐘』：沒有找到來源"
+   ],
+   "unknown": [
+    "官網入場資訊頁（info.htm）內容抓不到，開放時間、公休無法以官方資料確認，需電話 037-792121#825 或看園區臉書公告",
+    "照片：維基共享資源只有2張；其他為部落格照片，未下載，園區主景（鹽包模型、戲水廣場）沒有可放網站的照片",
+    "停車：bunnyann 說園區內有免費停車場（單一來源）"
+   ]
+  },
+  {
+   "id": "xinpu",
+   "intro": "新埔車站是1922年啟用的木造小車站，白色的木板牆、斜屋頂，二樓有圓形的牛眼窗，是日治時期留下來的樣子。它是西部鐵路上離海最近的車站，走十分鐘左右越過堤防就到海邊。月台上有天橋可以走上去。這裡只有區間車停，一小時不到一班，上車前一定要先查時刻表。車站附近幾乎沒有店，先吃飽、帶水再來。",
+   "highlights": [
+    "白色木板牆和圓形牛眼窗的老站房",
+    "天橋上走一走，看月台和遠方的海",
+    "沿指標走到底，翻過堤防就是海"
+   ],
+   "facts": [
+    {
+     "k": "年代",
+     "v": "1922年（大正11年）10月11日開業，舊稱新埔驛",
+     "source": "https://zh.wikipedia.org/wiki/新埔車站_(苗栗縣)",
+     "date": "2026"
+    },
+    {
+     "k": "身分",
+     "v": "苗栗縣歷史建築（車站類），2005年6月7日評定；維基頁未寫『縣定古蹟』",
+     "source": "https://zh.wikipedia.org/wiki/新埔車站_(苗栗縣)",
+     "date": "2026"
+    },
+    {
+     "k": "停靠",
+     "v": "只有區間車停靠，乙種簡易站；有島式與岸式月臺、跨線天橋；2025年日均約176人次",
+     "source": "https://zh.wikipedia.org/wiki/新埔車站_(苗栗縣)",
+     "date": "2026"
+    },
+    {
+     "k": "地址",
+     "v": "苗栗縣通霄鎮新埔里新埔57號",
+     "source": "https://zh.wikipedia.org/wiki/新埔車站_(苗栗縣)",
+     "date": "2026"
+    },
+    {
+     "k": "特色",
+     "v": "西部幹線離海最近的車站，沿指標走到底可看到堤防，再過去就是海邊",
+     "source": "https://travel.yam.com/article/115120",
+     "date": "2019-10-05"
+    }
+   ],
+   "photos": [
+    {
+     "file": "ref/photos/xinpu/1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2022_TRA_Xinpu_Station_N.jpg",
+     "author": "Taiwankengo",
+     "license": "CC BY-SA 4.0",
+     "use": "site",
+     "shows": "站房側面全景，白色木造、斜屋頂"
+    },
+    {
+     "file": "ref/photos/xinpu/2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2022_TRA_Xinpu_Station_N3.jpg",
+     "author": "Taiwankengo",
+     "license": "CC BY-SA 4.0",
+     "use": "site",
+     "shows": "站房正面，牛眼窗與木板牆"
+    },
+    {
+     "file": "ref/photos/xinpu/3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:TRA_Xinpu_Station_footbridge_20170611.jpg",
+     "author": "Cheng-en Cheng（Flickr，由 Solomon203 上傳）",
+     "license": "CC BY-SA 2.0",
+     "use": "site",
+     "shows": "站內人行天橋，通往第一月台"
+    },
+    {
+     "file": "ref/photos/xinpu/4.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:通霄鎮_新埔車站_Xinpu_Station_-_panoramio.jpg",
+     "author": "Foxy Who",
+     "license": "CC BY-SA 3.0",
+     "use": "site",
+     "shows": "站房正面近景"
+    }
+   ],
+   "conflicts": [
+    "樣稿寫『縣定歷史建築』：維基寫『歷史建築』、搜尋資料寫『苗栗縣歷史建築』；沒有找到官方公告，『縣定』二字（可能被誤認為縣定古蹟）建議改成『縣歷史建築』",
+    "樣稿寫『站在天橋上看得到海』：沒有找到文字來源，天橋照片只看到月台與人，無法確認"
+   ],
+   "unknown": [
+    "『附近幾乎沒有吃的』：沒有找到來源",
+    "班次、時刻：只知一小時不到一班（遊記），沒有台鐵官方時刻",
+    "官方文化資產公告（登錄日期與文號）：沒有查到"
+   ]
+  },
+  {
+   "id": "qiumao",
+   "intro": "秋茂園是旅日華僑黃秋茂出資蓋的私人公園，1975年在通霄開園，面積約一萬五千坪，靠海，現在是鎮公所整修後免費開放的公園。園裡有很多涼亭，走道兩旁種了扁柏，沿路是彩色的塑像：西遊記、八仙過海、十二生肖，還有烏龜揹著『飲水思源』的牌子。園區比較老舊，有些塑像已經斑駁，走路慢慢逛、不趕時間最適合。",
+   "highlights": [
+    "彩色塑像：西遊記、八仙過海、十二生肖",
+    "扁柏夾道的長走道",
+    "涼亭很多，可以坐著休息"
+   ],
+   "facts": [
+    {
+     "k": "開放",
+     "v": "每天 08:00–17:00",
+     "source": "https://travel.yam.com/article/134475",
+     "date": "2024-04-24"
+    },
+    {
+     "k": "開放",
+     "v": "週一至週日 08:00–17:00",
+     "source": "https://supertaste.tvbs.com.tw/travel/352666",
+     "date": "不明"
+    },
+    {
+     "k": "費用",
+     "v": "免費（標題寫假日免費散步，未見收費說明）",
+     "source": "https://travel.yam.com/article/134475",
+     "date": "2024-04-24"
+    },
+    {
+     "k": "地址",
+     "v": "苗栗縣通霄鎮通灣里20-1號，電話 037-792648",
+     "source": "https://travel.yam.com/article/134475",
+     "date": "2024-04-24"
+    },
+    {
+     "k": "年代",
+     "v": "1971年動工、1975年開園，約一萬五千坪，通霄園區是目前唯一保存的秋茂園，由鎮公所整修，2014年完工開放",
+     "source": "https://zh.wikipedia.org/wiki/秋茂園",
+     "date": "2026"
+    }
+   ],
+   "photos": [
+    {
+     "file": "ref/photos/qiumao/1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Qiumao_Garden_秋茂園_-_panoramio_(1).jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0",
+     "use": "site",
+     "shows": "半圓形地球造型雕塑，上面有人像"
+    },
+    {
+     "file": "ref/photos/qiumao/2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Qiumao_Garden_秋茂園_-_panoramio_(5).jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0",
+     "use": "site",
+     "shows": "大榕樹下的涼亭和小石橋"
+    },
+    {
+     "file": "ref/photos/qiumao/3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:秋茂園_Qiumao_Garden_-_panoramio_(9).jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0",
+     "use": "site",
+     "shows": "扁柏夾道的步道"
+    },
+    {
+     "file": "ref/photos/qiumao/4.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:秋茂園_Qiumao_Garden_-_panoramio_(8).jpg",
+     "author": "lienyuan lee",
+     "license": "CC BY 3.0",
+     "use": "site",
+     "shows": "紅色台座上的金色坐佛與觀音塚"
+    }
+   ],
+   "conflicts": [
+    "樣稿寫『金色大佛、十二生肖、西遊記』：十二生肖和西遊記有多個來源；金色大佛沒有任何文字來源提到，但維基共享資源照片 qiumao/4 看得到金色坐佛立在『博愛觀音塚』台座上，所以大佛應是這座金色坐佛（尺寸不大），建議改成『金色佛像』",
+    "維基寫十二生肖在台南海濱園區；yam/tvbs寫通霄園區有十二生肖，兩說不同，沒有再找到第三來源",
+    "樣稿寫『離新埔車站走路約 5 分鐘』：座標直線距離約 380 公尺，但沒有找到文字來源"
+   ],
+   "unknown": [
+    "年代以維基為主，缺第二個來源（單一來源）",
+    "目前是否有封閉整修：搜尋沒有找到2025–2026公告",
+    "『雕像破損』：只有一篇說『略顯斑駁』，沒有官方資料"
+   ]
+  }
+ ],
+ "extra": {
+  "sunset": "推薦3處（皆為公有道路或公共設施，距離以座標直線估算，路程需自行查）。1) 日落大道觀景台（台61線通霄新埔聯絡道，正式名稱新埔日落大道休憩站）：離新埔車站約0.7公里（地圖中心座標估算，非精確），步行約10–15分鐘，沿台1線走；2023年完工，2024-07-26正式啟用，有座椅、公廁與停車格，每年5月下旬和7月下旬夕陽剛好落在大道正中央，入海約2分多鐘（自由時報 https://news.ltn.com.tw/news/life/breakingnews/4749551 、https://news.ltn.com.tw/news/life/breakingnews/4744122 ；遊記 https://linnote.com/tongxiao-sunset-strip/ ）。注意：車流快，不要站到車道上拍；開放時間有衝突（24小時 vs 平日08:00–16:40、假日全天），要看夕陽請先確認。2) 嶺頂福德祠與瞭望臺（新埔路上山，即心形公路再往上）：離新埔車站直線約1.2公里，要開車或騎車；從台1線新埔橋南橋頭轉新埔路，往上約2公里到路底的福德祠，路窄蜿蜒（遊記 https://travel.yam.com/article/86572 ，2015-11-17），無遮蔽、可360度看海；標題寫賞夕陽但內文沒有描述夕陽，另有遊記說秋芒盛開時搭配夕陽拍攝（搜尋摘要，單一來源，未能再確認）。山坡陡，曾有墜谷意外（https://news.tvbs.com.tw/local/1384374 ），不要走下山坡。 3) 新埔車站旁海堤：從車站沿指標走到底翻過堤防就是海邊，約150公尺到十分鐘（https://travel.yam.com/article/115120 ，2019-10-05；https://smiletaiwan.cw.com.tw/article/5122 未能讀取），夕陽也有人推薦，但沒有找到固定的看夕陽點與官方資料（單一來源，距離最近）。不建議：秋茂園只開到17:00，冬天夕陽前就關門。"
+ }
+}

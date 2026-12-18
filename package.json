@@ -1,0 +1,16 @@
+{
+  "name": "tongxiao",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs",
+    "img": "python scripts/build_img.py"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.62.1",
+    "qrcode-generator": "^1.5.2"
+  }
+}

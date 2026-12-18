@@ -1,0 +1,8 @@
+.cache/
+ref/
+node_modules/
+dist/
+.env
+*.log
+pic/
+__pycache__/
