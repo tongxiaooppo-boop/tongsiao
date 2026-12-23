@@ -22,7 +22,7 @@
 | `data/` | 資料，改店家只動這裡。`map.json` 由 `scripts/build_map.py` 產生 |
 | `src/lib.js` | 共用純函式和常數：投影、距離、導航連結、分類。不碰畫面、不讀檔 |
 | `src/pages/` | 建置時執行，產生 HTML：外框 `shell`、`map`（首頁也是這頁）、`route`、解說頁 `spot` |
-| `src/app/` | 瀏覽器執行：`engine` 地圖、`layout` 貼紙排位、`ui` 小零件、`card` 小卡、`explore` 看地圖、`route` 走路線、`spot` 返回鍵 |
+| `src/app/` | 瀏覽器執行：`engine` 地圖、`layout` 貼紙排位、`ui` 小零件、`card` 小卡、`explore` 看地圖、`route` 走路線、`spot` 返回鍵、`desk` 電腦版手機框 |
 | `src/img/` | `npm run img` 產生：`<圖>.webp` 大圖、`-s` 白邊貼紙、`-c` 去背小圖 |
 | `dist/` | 建置結果，不進 git，不要手改 |
 | `mock/` | 樣稿，凍結，只供對照 |

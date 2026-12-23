@@ -13,10 +13,11 @@ ${c.trial ? '<meta name="robots" content="noindex">\n' : ''}<title>${esc(v.title
 <meta property="og:type" content="website"><meta property="og:locale" content="zh_TW"><meta property="og:title" content="${esc(v.title)}"><meta property="og:description" content="${esc(v.desc)}">${og}
 <link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
 <link href="${c.root}style.css" rel="stylesheet">
+<script src="${c.root}app/desk.js"></script>${v.script ? `<link rel="modulepreload" href="${c.root}app/${v.script}">` : ''}
 </head>
 <body class="${v.page}"${data}>
 ${v.body}
-${v.script ? `<script type="module" src="${c.root}app/${v.script}"></script>` : ''}
+${v.script ? `<script type="module">document.documentElement.classList.contains('desk') || import('${c.root}app/${v.script}')</script>` : ''}
 </body>
 </html>
 `;

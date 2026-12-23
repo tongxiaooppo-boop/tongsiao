@@ -1,5 +1,5 @@
 [
-{"id":"street","name":"通霄老街與虎頭山","tagline":"水煎包、媽祖廟、古早肉餅、神社、看海","color":"#b8660a","hero":"mfz",
+{"id":"street","name":"通霄老街與虎頭山","tagline":"水煎包、媽祖廟、古早肉餅、神社、看海","color":"#a05504","hero":"mfz",
  "train":[{"say":"查火車","to":"2170"}],
  "avoid":{"days":[1],"say":"避開週一，念清居公休"},
  "stops":[
@@ -13,7 +13,7 @@
   {"spot":"hutou","leg":{"mode":"walk","say":"從神社旁的步道往上走，有階梯"}},
   {"spot":"nianqing","leg":{"mode":"walk","say":"下山走回老街"}}],
  "todo":[]},
-{"id":"farm","name":"飛牛牧場","tagline":"草原乳牛、牛奶火鍋、小鴨、上田咖啡","color":"#3f7d30","hero":"flyingcow",
+{"id":"farm","name":"飛牛牧場","tagline":"草原乳牛、牛奶火鍋、小鴨、上田咖啡","color":"#397329","hero":"flyingcow",
  "train":[{"say":"查火車","to":"2170"}],
  "avoid":{"days":[3],"say":"避開週三，上田咖啡公休"},
  "stops":[

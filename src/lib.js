@@ -4,7 +4,7 @@ export const MW = 1024, MH = 1536, PXKM = 1536 / 20.8;
 const LAT0 = 24.4890, LNG0 = 120.7068, KLAT = 110.77, KLNG = 111.32 * Math.cos(LAT0 * Math.PI / 180);
 export const xy = (lat, lng) => [MW / 2 + (lng - LNG0) * KLNG * PXKM, MH / 2 - (lat - LAT0) * KLAT * PXKM];
 
-export const KINDS = { food: ['吃的', '#d06c08'], temple: ['廟宇', '#cf3f2c'], sight: ['風景', '#1d86a6'], farm: ['農場', '#5c9a3c'], bike: ['YouBike', '#b97a00'] };
+export const KINDS = { food: ['吃的', '#b85c00'], temple: ['廟宇', '#cf3f2c'], sight: ['風景', '#1a7d9b'], farm: ['農場', '#498030'], bike: ['YouBike', '#9a6600'] };
 // 沒有專屬圖的地點用這四個小圖示：刀叉、廟、山、葉子
 const ICON = { food: 'M7 3v7a2 2 0 0 0 4 0V3M9 3v18M17 21v-7M17 14c-3 0-3-11 0-11z', temple: 'M3 9c4 0 7-2 9-5 2 3 5 5 9 5M6 10v10M18 10v10M3 20h18M10 20v-6h4v6', sight: 'M2 19 9 7l4 7 3-4 6 9z', farm: 'M5 19C4 9 10 4 20 4c0 10-5 16-15 15zM5 19l8-8', bike: 'M5.5 20a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM18.5 20a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM5.5 16.5 9 9h6l3.5 7.5M9 9l3 7.5L15 9M7.5 6h3M15 9l-1-3h3' };
 export const kindIcon = k => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICON[k]}"/></svg>`;
