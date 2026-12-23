@@ -28,6 +28,10 @@ test('每一種頁面的手機框都在正中間、整個看得到', async () =>
     assert.ok(b.y >= 10 && Math.abs(b.y * 2 + b.height - h) <= 1 && Math.abs(b.x * 2 + b.width - w) <= 1, `${u} ${w}×${h}`); await p.close();
   }
 });
+test('框裡的分類按鈕可以用滾輪左右捲到最後一個', async () => {
+  const p = await open(''), f = await inner(p); await f.waitForSelector('.stk em'); await f.hover('.chips button >> nth=1'); await p.mouse.wheel(0, 900); await p.waitForTimeout(200);
+  const r = await f.locator('.chips button').last().evaluate(e => e.getBoundingClientRect().right); assert.ok(r <= 390, r); await p.close();
+});
 test('框裡的外部連結都開新分頁', async () => {
   for (const u of ['map/#食28', 'route/mazu/', 'spot/f28/', 'spot/xinpu/']) { const p = await open(u), f = await inner(p); await f.waitForSelector('a[target=_blank]'); assert.equal(await f.locator('a[href^="http"]:not([target=_blank])').count(), 0, u); await p.close(); }
 });

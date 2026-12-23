@@ -2,6 +2,11 @@
 // 放在 <head> 用一般 script 載入，才會在畫面出現之前決定；套框時 html 有 desk，shell.js 就不載入該頁自己的程式。
 (() => {
   const q = new URLSearchParams(location.search);
+  if (window.top !== window) {
+    document.documentElement.classList.add('in-desk');   // 框裡不顯示捲軸，滾輪照樣能捲
+    // 橫排的分類按鈕：滑鼠滾輪改成左右捲
+    addEventListener('wheel', e => { const r = e.target.closest?.('.chips'); if (r && !e.deltaX && r.scrollWidth > r.clientWidth) { r.scrollLeft += e.deltaY; e.preventDefault(); } }, { passive: false });
+  }
   if (window.top !== window || q.has('app') || !matchMedia('(pointer: fine)').matches || innerWidth < 700) return;
   q.set('app', '1'); document.documentElement.classList.add('desk');
   addEventListener('DOMContentLoaded', () => {
