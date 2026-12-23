@@ -39,7 +39,7 @@ function go(i, ms) {
   };
   box.innerHTML = p ? `${bars(i)}<div class="card"><img src="${img(p.pic + '-c')}" alt=""><h2>${esc(full[i])}<br><small>第 ${i + 1} 站，共 ${ps.length} 站</small></h2><p>${esc(st.say ?? S.get(p.id)?.short ?? p.desc)}</p></div>${st.picks ? `<div class="picks">${st.picks.map(k => `<a href="${link('map/', '#' + k.id)}">${esc(P.get(k.id).name.replace(/（.*）/, ''))}<small>${esc(k.say)}</small></a>`).join('')}</div>` : ''}${how(i) ? `<p class="how">${esc(how(i))}</p>` : ''}
     <div class="go"><button type="button" class="main" data-n>${i < ps.length - 1 ? '下一站' : '看整條'}</button>${st.picks ? '' : navA(p, false) + (S.has(p.id) || p.page ? `<a href="${link(pageOf(p.id))}">解說</a>` : '')}<a href="${link('map/', '#near=' + p.id)}">看附近</a></div>`
-    : `${bars(-1)}<h2 class="all">${full.map(esc).join(' → ')}</h2><p class="how">${esc(r.avoid.say)}。</p><div class="go"><button type="button" class="main" data-n>從第 1 站開始</button>${r.train.map(t => `<a href="${trainUrl(t)}" target="_blank" rel="noopener">${esc(t.say)}</a>`).join('')}</div>`;
+    : `${bars(-1)}<ol class="all">${full.map((n, k) => `<li><b>${k + 1}</b>${esc(n)}</li>`).join('')}</ol><p class="how">${esc(r.avoid.say)}。</p><div class="go"><button type="button" class="main" data-n>從第 1 站開始</button>${r.train.map(t => `<a href="${trainUrl(t)}" target="_blank" rel="noopener">${esc(t.say)}</a>`).join('')}</div>`;
   box.querySelector('[data-n]').onclick = () => go(i < ps.length - 1 ? i + 1 : -1);
   map.resize(); pins();   // 下方卡片高度變了，地圖要重量尺寸，貼紙大小看剩多高
   if (p) map.fly(p.x, p.y, clamp(2.2 / Math.min(...ps.filter(q => q !== p).map(q => km(q, p))), 1.1, 9), 34 - map.h / 2 < -70 ? -70 : 34 - map.h / 2, ms); else map.fit(shape, 64, 14, ms);
