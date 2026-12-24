@@ -4,7 +4,7 @@ import { KINDS, esc, kindIcon, navUrl, nearest, distText, routesOf, trainUrl } f
 export function spotPage(c, s) {
   const p = c.P.get(s.id), short = s.short ?? p.desc, hero = s.hero ?? p.pic, food = !s.hero && p.kind === 'food', pics = s.pics ?? [], dates = [...s.facts.map(f => f.checked), ...(s.checked ? [s.checked] : [])].sort(), hours = p.gmap, near = nearest(c.spots.map(t => c.P.get(t.id)), p, 3), inRoutes = routesOf(c.routes, s.id);
   return {
-    title: `${p.name}｜通霄旅遊地圖`, desc: short, share: s.hero ?? 'gongtian', page: 'spot', script: 'spot.js',
+    title: `${p.name}｜來去通霄`, desc: short, share: s.hero ?? 'gongtian', page: 'spot', script: 'spot.js',
     body: `<header class="bar"><a class="back" href="${c.link('map/', '#' + s.id)}">‹ 回地圖</a></header>
 <main>${s.hero ? `<img class="hero" src="${c.img(hero)}" alt="${esc(p.name)}手繪圖">` : hero ? `<img class="hero food" src="${c.img(hero + '-c')}" alt="">` : `<div class="hero none" style="--c:${KINDS[p.kind][1]}">${kindIcon(p.kind)}</div>`}<div class="in">
 <h1>${esc(p.name)}</h1><div class="kind">${esc(s.tag)}</div>

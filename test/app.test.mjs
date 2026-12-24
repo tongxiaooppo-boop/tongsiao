@@ -27,7 +27,7 @@ test('360 寬不橫向捲動', async () => {
   await page.setViewportSize({ width: 390, height: 780 });
 });
 test('首頁就是全鎮地圖：四邊都在畫面裡、景點貼紙不出界，小圖示切到路線', async () => {
-  await open(''); await shot('home-map'); assert.match(await page.innerText('h1'), /通霄旅遊地圖/);
+  await open(''); await shot('home-map'); assert.match(await page.innerText('h1'), /來去通霄/);
   const v = await page.locator('.m').boundingBox(), n = await page.locator('.stk').count(); assert.equal(n, Object.keys(HOME).length);
   for (let i = 0; i < n; i++) for (const t of ['img', 'em']) { const b = await page.locator('.stk').nth(i).locator(t).boundingBox(); assert.ok(b.x >= v.x && b.y >= v.y - 1 && b.x + b.width <= v.x + v.width && b.y + b.height <= v.y + v.height + 1, `第 ${i + 1} 張 ${t} 出界`); }
   await page.click('[aria-label="選路線"]'); await page.waitForURL('**/route/'); await page.click('text=看地圖'); await page.waitForURL('**/map/');
@@ -103,7 +103,7 @@ test('挑一家的站：列出三家，點第二家打開它的小卡，再跳�
   await page.click('text=在〈通霄老街與虎頭山〉路線裡'); await page.waitForURL('**/route/street/**'); assert.match(await page.innerText('.stop h2'), /水煎包[\s\S]*第 1 站/);
 });
 test('選路線頁第四格：下載 A3 地圖', async () => {
-  await open('route/'); assert.equal(await page.locator('.themes a').count(), 4); await shot('themes');
+  await open('route/'); assert.equal(await page.locator('.themes a').count(), 5); assert.equal(await page.locator('.themes a[href$="install.html"]').count(), 1); await shot('themes');
   const [d] = await Promise.all([page.waitForEvent('download'), page.click('text=下載地圖')]); assert.equal(d.suggestedFilename(), '通霄旅遊地圖-A3.jpg'); assert.ok(fs.statSync(await d.path()).size > 1e6);
 });
 test('路線沿著道路畫，整條都在畫面裡，號碼不互相蓋住', async () => {

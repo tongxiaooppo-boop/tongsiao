@@ -11,7 +11,7 @@
   q.set('app', '1'); document.documentElement.classList.add('desk');
   addEventListener('DOMContentLoaded', () => {
     const f = document.createElement('iframe'), wrap = document.createElement('div');
-    f.className = 'desk-phone'; f.title = '通霄旅遊地圖'; f.src = `${location.pathname}?${q}${location.hash}`;
+    f.className = 'desk-phone'; f.title = '來去通霄'; f.src = `${location.pathname}?${q}${location.hash}`;
     // 框裡換頁或換小卡，外層的網址和標題跟著換，重新整理、複製網址都是同一個畫面
     f.addEventListener('load', () => {
       try {

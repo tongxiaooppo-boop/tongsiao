@@ -21,7 +21,7 @@ const cards = data.spots.map(({ id, tag, showAt, short, alert }) => ({ id, tag, 
 const routes = data.routes.map(({ todo, ...r }) => r);
 write('data.js', '// 由 scripts/build.mjs 產生，不要手改\n' + Object.entries({ PLACES: places, BIKES: data.bikes.map(b => { const [x, y] = xy(b.lat, b.lng); return { ...b, pic: null, x: +x.toFixed(2), y: +y.toFixed(2) }; }), SPOTS: cards, ROUTES: routes, LEGS: data.legs, LINES: data.map.lines, TOWN: data.map.town }).map(([k, v]) => `export const ${k}=${JSON.stringify(v)};\n`).join(''));
 
-for (const f of ['lib.js', 'style.css', 'app', 'img', 'file']) fs.cpSync(path.join(src, f), path.join(dist, f), { recursive: true });
+for (const f of ['lib.js', 'style.css', 'app', 'img', 'file', 'icons', 'manifest.webmanifest', 'install.html', 'install.js']) fs.cpSync(path.join(src, f), path.join(dist, f), { recursive: true });
 
 if (TRIAL) write('_headers', '/*\n  X-Robots-Tag: noindex\n');   // Cloudflare Pages 用
 
